@@ -3559,43 +3559,7 @@
       "source": "freelancermap.de",
       "title": "Python Data Engineer Fahrplandatenformate (z.B. HRDF, DINO, NeTEx oder GTFS) (m/w/d) - 80% REMOTE",
       "url": "https://www.freelancermap.de/projekt/python-data-engineer-fahrplandatenformate-z-b-hrdf-dino-netex-oder-gtfs-m-w-d-80-prozent-remote-3073351"
-    },
-    {
-      "description": "Wir suchen für unser Accounting-Team kurzfristig eine erfahrene Unterstützung für ca. 3 Monate evtl. länger. Im Mittelpunkt steht die operative Buchhaltung. Du unterstützt uns im Tagesgeschäft und hilfst dabei, unsere laufenden Prozesse während der Einführung unseres neuen ERP-Systems Odoo sicherzustellen. Deine Aufgaben: Prüfung, Kontierung und Buchung von Eingangsrechnungen Kreditoren- und Debitorenbuchhaltung Vorbereitung von Zahlungsläufen Bankabstimmungen und Klärung offener Posten Unterstützung bei Monatsabschlüssen Allgemeine administrative Aufgaben im Accounting Das solltest du mitbringen: Mehrjährige praktische Erfahrung in der Finanzbuchhaltung Gute Kenntnisse in HGB und Umsatzsteuer Sicherer Umgang mit Buchhaltungssoftware, idealerweise Odoo oder DATEV Selbstständige, strukturierte und sorgfältige Arbeitsweise Sehr gute Deutschkenntnisse Rahmenbedingungen: Dauer: ca. 3 Monate Start: möglichst kurzfristig Einsatzort: Frankfurt am Main, Umfang: nach Vereinbarung Wir freuen uns auf eine zuverlässige und engagierte Unterstützung, die sich schnell in bestehende Abläufe einarbeiten kann.",
-      "first_seen": "2026-11-14T20:24:03.485108+00:00",
-      "id": "d6096dfee5156459",
-      "matched_keywords": [
-        "ems"
-      ],
-      "published": "2026-11-14T21:17:20+01:00",
-      "source": "freelancermap.de",
-      "title": "Buchhalterin /Freelance Accountant",
-      "url": "https://www.freelancermap.de/projekt/buchhalterin-freelance-accountant"
-    },
-    {
-      "description": "Projektziel: Gewinnung von Gastronomen und Lieferdiensten als Nutzer eines kostenlosen Bestellsystems mit optimiertem Webshop. Die Agenten sollen Gastronomen davon überzeugen, dass das System dauerhaft kostenlos ist und keine Grundgebühr sowie keine Provision anfällt. Hauptaufgaben: - Durchführung von Cold Calls mit vorhandenen Datensätzen - Überzeugungsarbeit gegenüber Gastronomen hinsichtlich des kostenlosen Modells - Nutzung der bereitgestellten Vertriebs-App zum Telefonieren über VoIP Voraussetzungen: - Erfahrung im Cold Calling - Überzeugungsstärke im telefonischen Vertrieb - Erfahrung im Umgang mit Gastronomen oder im Gastro-Umfeld von Vorteil Erwartetes Ergebnis: Erfolgreiche Gewinnung von Gastronomen und Lieferdiensten als Nutzer des Bestellsystems, sodass diese ihren Betrieb über den bereitgestellten Webshop abwickeln können.",
-      "first_seen": "2026-11-14T15:32:21.235540+00:00",
-      "id": "d3129b126394ed73",
-      "matched_keywords": [
-        "ems"
-      ],
-      "published": "2026-11-14T14:12:15+01:00",
-      "source": "freelancermap.de",
-      "title": "Erfahrene Cold Call Agenten für Gastro-Vertrieb gesucht",
-      "url": "https://www.freelancermap.de/projekt/erfahrene-cold-call-agenten-fuer-gastro-vertrieb-gesucht"
-    },
-    {
-      "description": "Für unseren Kunden aus dem öffentlichen Dienst suchen wir ab sofort einen DevOps-Engineer / CI/CD & Infrastructure Automation Specialist (m/w/d) +++Wichtig: Deadline für Rückmeldungen bis Montag 9 Uhr+++ Start: asap Laufzeit: 12 Monate + Auslastung: Vollzeit Einsatzort: 90% Remote - Frankfurt +++Bereitschaft für eine SÜ2 muss gegeben sein+++ Aufgaben: Die zentralen Aufgaben des DevOps-Engineers umfassen folgende Tätigkeitsbereiche: • Konzeption & Weiterentwicklung von CI/CD-Prozessen: Konzeption, Automatisierung und kontinuierliche Weiterentwicklung moderner CI/CD- und Deployment-Prozesse im agilen Team für die IT-Anwendungen • Pipeline- & IaC-Entwicklung: Entwicklung und Betreuung automatisierter Build-, Test- und Deployment-Pipelines unter Nutzung von: • Jenkins & GitHub Actions für Continuous Integration und Continuous Deployment. • Terraform zur automatisierten Bereitstellung und Verwaltung von Infrastruktur nach dem Infrastructure-as-Code (IaC)-Prinzip. • Python & Bash zur Entwicklung von Automatisierungs- und Hilfsskripten. • Git-basierten Arbeitsweisen (GitOps) für nachvollziehbare, reproduzierbare und standardisierte Bereitstellungsprozesse. • Schnittstelle zwischen Entwicklung & Betrieb: Enger Austausch mit Softwareentwicklung und IT-Betrieb, Analyse bestehender Ablauf- und Deployment-Prozesse sowie Identifikation und Umsetzung von Potenzialen für Standardisierung und Automatisierung. • Standards, Konzepte & Enablement: Entwicklung technischer Konzepte, Standards und Lösungen für die kontinuierliche Weiterentwicklung der DevOps-Prozesse sowie aktive Unterstützung und Schulung der agilen Entwicklungsteams bei deren Einführung und Nutzung. • Container-Orchestrierung & Target-Deployments: Automatisierte Bereitstellung containerisierter Microservices (Docker/Podman) auf Zielplattformen wie Kubernetes oder Red Hat OpenShift (z. B. mittels Helm oder ArgoCD). • DevSecOps & Compliance: Integration automatisierter Sicherheitstests (Vulnerability Scans, statische Codeanalyse via SonarQube/Trivy) in die Pipelines unter strikter Einhaltung behördlicher Sicherheitsvorgaben (BSI IT-Grundschutz). • Pipeline-Monitoring & Observability: Etablierung von Monitoring- und Logging-Lösungen zur Überwachung der Pipeline-Performance, Build-Zeiten und Infrastruktur-Gesundheit (z. B. via Prometheus, Grafana). Must-haves Skills: Ausbildung & Qualifikation Abgeschlossenes Hochschulstudium der Informatik bzw. eines vergleichbaren Fachgebiets oder auf anderem Weg erworbene gleichwertige Fähigkeiten und Erfahrungen. CI/CD & Pipeline-Engineering Fundierte Kenntnisse und praktische Erfahrung beim Aufbau, Betrieb und bei der Weiterentwicklung von CI/CD- und Deployment-Pipelines. CI/CD-Werkzeuge Gute Kenntnisse in CI/CD-Werkzeugen, insbesondere Jenkins und/oder GitHub Actions. Infrastructure as Code (IaC) Kenntnisse und praktische Erfahrung im Bereich Infrastructure as Code, insbesondere mit Terraform. Skript- & Programmiersprachen Gute Kenntnisse in Skript- und Programmiersprachen, insbesondere Python und/oder Bash. Prozessverständnis Dev & Ops Ein sehr gutes Verständnis für das Zusammenspiel von Softwareentwicklung und IT-Betrieb sowie für automatisierte, standardisierte und reproduzierbare Bereitstellungsprozesse. Deutsch und Englisch fließend in Wort und Schrift (mindestens Sprachlevel C1 in Deutsch und B2 in Englisch) Skills: • Container- & Cloud-Plattformen: Praktische Erfahrung im Umgang mit Docker/Podman sowie beim Deployment auf Kubernetes oder Red Hat OpenShift. • GitOps & Deployment-Tools: Erfahrung mit GitOps-Konzepten und modernen Deployment-Werkzeugen wie ArgoCD, FluxCD oder Helm. • DevSecOps & BSI-Grundschutz: Vorkenntnisse in behördlichen Sicherheitsanforderungen (BSI IT-Grundschutz), automatisierter Sicherheitsprüfung in CI/CD-Pipelines (Trivy, SonarQube) und Zertifikatsmanagement (mTLS, Vault). • Monitoring & Observability: Kenntnisse in Werkzeugen zur System- und Pipeline-Überwachung (z. B. Prometheus, Grafana, ELK/EFK-Stack). • Öffentlicher Sektor / KONSENS: Praktische Erfahrung in IT-Projekten der öffentlichen Verwaltung, der Finanzverwaltung (KONSENS) oder behördlichen Infrastrukturumgebungen.",
-      "first_seen": "2026-11-14T15:32:21.235540+00:00",
-      "id": "0924dd38696359eb",
-      "matched_keywords": [
-        "agil"
-      ],
-      "published": "2026-11-14T10:46:40+01:00",
-      "source": "freelancermap.de",
-      "title": "DevOps-Engineer / CI/CD & Infrastructure Automation Specialist (m/w/d)",
-      "url": "https://www.freelancermap.de/projekt/devops-engineer-ci-cd-und-infrastructure-automation-specialist-m-w-d"
     }
   ],
-  "updated_at": "2026-11-28T12:41:46.029389+00:00"
+  "updated_at": "2026-11-28T20:44:06.872474+00:00"
 }
