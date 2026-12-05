@@ -1,6 +1,18 @@
 {
   "projects": [
     {
+      "description": "AML/KYC-Berater zur Unterstützung bei der Umsetzung der EU-Geldwäscheverordnung (AMLR) gesucht. Inhaltlich geht es u. a. um KYC-Prozesse und -Tooling, Umsetzung regulatorischer Anforderungen, AML-Risikomanagement, Monitoring/Screening sowie die Weiterentwicklung interner Regelwerke und Prozesse. Wichtigste Voraussetzungen: Mind. 2 Jahre Beratungs-/Berufserfahrung im Bankenumfeld in relevanten AML/KYC-Themen Erfahrung aus mindestens 2 relevanten AML/KYC-Projekten Fundierte AML/KYC-Kenntnisse, idealerweise AMLR/AMLD, GwG, MaRisk, EBA/BaFin Praxiserfahrung z. B. in KYC/Onboarding, Risikoanalyse, AML-Rating, Transaktionsmonitoring/Screening oder regulatorischen Prozessen Erfahrung mit agilen Arbeitsweisen im Bankenumfeld sowie praktische Jira-Erfahrung Einsatz: Start 04.01.2027, zunächst bis 31.08.2027, geplant ca. 60 % onsite in NRW / 40 % remote . Bei Interesse bitte CV an: *****",
+      "first_seen": "2026-12-05T01:31:19.462642+00:00",
+      "id": "b227ca6508c70049",
+      "matched_keywords": [
+        "agil"
+      ],
+      "published": "2026-12-04T21:30:30+01:00",
+      "source": "freelancermap.de",
+      "title": "AML-/KYC-Berater gesucht / Onsite-Einsatz NRW",
+      "url": "https://www.freelancermap.de/projekt/aml-kyc-berater-gesucht-onsite-einsatz-nrw"
+    },
+    {
       "description": "App Tracking Engineer (m/w/d) Referenz: 02641e61-266d-4bba-a6ce-642d83be8b50 Beginn: asap Dauer: 3 MM++ Meine Aufgaben: Durchführung von QA und Testing für App-Tracking auf iOS und Android inklusive Fehleranalyse, Retests und Validierung von Tracking-Events Konzeption und technische Umsetzung neuer Tracking-Anforderungen, inklusive Events, Attribute, JSON Schemas und server-side Google Tag Manager (sGTM) Weiterentwicklung und Monitoring der serverseitigen Tracking-Infrastruktur, inklusive Amplitude, Adjust, Grafana sowie Fehleranalyse und Optimierungen Umsetzung von Mobile Attribution, Deep Linking und Event Enrichment sowie Dokumentation und Abstimmung mit Development-, DevOps- und Data-Teams Meine Qualifikation: Mindestens 5 Jahre Erfahrung im Digital Analytics / Tracking Engineering, insbesondere im App-Tracking für hybride iOS- und Android-Anwendungen Fundierte praktische Erfahrung mit server-side GTM, Google Tag Manager, JavaScript und JSON Schemas sowie idealerweise Amplitude und Adjust Gute Kenntnisse in Python, Git und Debugging-Tools wie Charles Proxy; Erfahrung mit Grafana/Loki, CI-Pipelines und containerisierten Services von Vorteil Kenntnisse im Consent- und Datenschutzumfeld (GDPR/TDDDG) sowie eine selbstständige, proaktive Arbeitsweise und sehr gute Englischkenntnisse Meine Vorteile: Renommierter Kunde Remote-Möglichkeit Über uns: Der Bereich IT ist unsere Kernkompetenz, auf deren Grundlage sich Hays entwickelt hat. Wir sind das größte privatwirtschaftlich organisierte IT-Personaldienstleistungsunternehmen in Deutschland und haben für jede Karrierestufe das passende Angebot – egal ob Sie an Vakanzen in agilen KMUs oder starken DAX-Konzernen interessiert sind. Wir beherrschen die komplette IT-Klaviatur von Support bis zur Softwarearchitektur oder Digitalisierung – dank unseres umfangreichen Portfolios ist für jeden etwas dabei. So konnten wir in den vergangenen Jahrzehnten im Rahmen einer Life-Long-Partnerschaft unzählige Fach- und Führungskräfte aus der IT dabei unterstützen, die Weichen für eine erfolgreiche Karriere zu stellen. Unser Beratungsteam ist spezialisiert und somit in der Lage, auf Ihre Wünsche und Vorstellungen einzugehen und Sie auf Bewerbungsgespräche und Vertragsverhandlungen bestens vorzubereiten. Probieren Sie es aus und erfahren Sie, was der Markt Ihnen zu bieten hat – völlig kostenfrei, diskret und unverbindlich! Wir freuen uns auf Sie. Mein Kontakt bei Hays: Referenznummer: ***** Kontakt aufnehmen: Email: ***** Telefone: *****",
       "first_seen": "2026-12-04T18:42:16.606303+00:00",
       "id": "0624dc217bdbcc50",
@@ -2921,19 +2933,7 @@
       "source": "freelancermap.de",
       "title": "Cloud Developer (w/m/d) Kubernetes, DevOps & technische Trainings | 90% remote | 5 Monate | SÜ2",
       "url": "https://www.freelancermap.de/projekt/cloud-developer-w-m-d-kubernetes-devops-und-technische-trainings-90-prozent-remote-5-monate-sue2"
-    },
-    {
-      "description": "Für ein mittelständisches Produktionsunternehmen suchen wir einen erfahrenen Interim Project Manager (m/w/d) zur Steuerung einer laufenden SAP S/4HANA Implementierung. Der Fokus der Rolle liegt auf der übergreifenden Koordination aller Projektbeteiligten, der Sicherstellung der Business Readiness sowie der Vorbereitung des geplanten Go-Lives. Kundendetails Unser Kunde ist ein produzierendes Unternehmen. Stellenbeschreibung Gesamtkoordination des SAP S/4HANA bis zum Go-Live und der anschließenden Hypercare-Phase Steuerung und Abstimmung zwischen Fachbereichen, Process Ownern, Management, IT und externem Implementierungspartner Nachverfolgung von Projektfortschritten, Aufgaben, Risiken, Abhängigkeiten und offenen Entscheidungen Organisation und Moderation von Projektmeetings, Workshops, Statusrunden und Steering Committees Sicherstellung der Readiness über alle relevanten Prozessbereiche hinweg, insbesondere Finance, Produktion, Supply Chain und Warenwirtschaft Koordination von Integrationstests, User Acceptance Tests (UAT), Cutover-Aktivitäten und Go-Live-Vorbereitungen Unterstützung bei der Definition von Verantwortlichkeiten sowie bei der Abstimmung zwischen den einzelnen Prozessverantwortlichen Proaktive Eskalation von Risiken und Engpässen sowie Entwicklung pragmatischer Lösungsansätze Enge Zusammenarbeit mit dem SAP-Implementierungspartner und den internen Stakeholdern Profil Mehrjährige Erfahrung als Projektmanager in SAP-Transformationsprojekten Nachweisbare Erfahrung mit SAP S/4HANA Implementierungen, idealerweise im Public-Cloud-Umfeld Erfahrung in der Steuerung komplexer Projekte mit mehreren Fachbereichen und externen Dienstleistern Ausgeprägte Kommunikations- und Stakeholder-Management-Skills auf unterschiedlichen Unternehmensebenen Hands-on-Mentalität sowie pragmatische und lösungsorientierte Arbeitsweise Fähigkeit, Menschen mitzunehmen, Verantwortlichkeiten einzufordern und Projekte strukturiert voranzutreiben Fließende Englischkenntnisse Das Angebot Wenn Sie Interesse an dieser Position haben, freuen wir uns auf Ihre Bewerbung.",
-      "first_seen": "2026-11-21T00:35:29.723603+00:00",
-      "id": "dee7ed518b0f18f8",
-      "matched_keywords": [
-        "projektmanager"
-      ],
-      "published": "2026-11-20T22:21:15+01:00",
-      "source": "freelancermap.de",
-      "title": "Interim Projektmanager SAP (m/w/d)",
-      "url": "https://www.freelancermap.de/projekt/interim-projektmanager-sap-m-w-d"
     }
   ],
-  "updated_at": "2026-12-04T18:42:16.657560+00:00"
+  "updated_at": "2026-12-05T01:31:19.498284+00:00"
 }
