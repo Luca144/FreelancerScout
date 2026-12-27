@@ -1,6 +1,18 @@
 {
   "projects": [
     {
+      "description": "Projektziel: Ziel des Projekts ist es, die bestehende IT-Infrastruktur einer Berliner Einzelkanzlei zu überprüfen, neu zu strukturieren und zukunftsfähig aufzustellen. Die IT-Umgebung ist über die Jahre organisch gewachsen und besteht aus verschiedenen, teilweise nicht optimal aufeinander abgestimmten Systemen. Angestrebt wird eine einheitliche, übersichtliche, sichere und wartungsfreundliche IT-Umgebung. Hauptaufgaben: - Bestandsaufnahme und Analyse der bestehenden IT-Infrastruktur - Bereinigung veralteter Benutzerkonten, Zugänge und Berechtigungen - Vereinheitlichung der Benutzer- und Arbeitsplatzkonfiguration - Optimierung der Zusammenarbeit zwischen macOS und Microsoft 365 - Synchronisierung der Kalender auf sämtlichen Arbeitsplätzen sowie Einrichtung gemeinsamer Kalender - Überprüfung und Neuordnung der bestehenden Datei- und Ordnerstrukturen - Entwicklung eines Konzepts zur zukünftigen Dokumentenverwaltung unter Einbindung von OneDrive und SharePoint - Überprüfung der bestehenden Server- und Netzwerkinfrastruktur - Optimierung der Datensicherung und IT-Sicherheit - Entwicklung standardisierter Prozesse für den Eintritt und Austritt von Mitarbeitern - Nachvollziehbare Dokumentation der gesamten IT-Infrastruktur Voraussetzungen: - Fundierte Kenntnisse in macOS und Microsoft 365 - Erfahrung in der System- und Netzwerkadministration - Kenntnisse in der Verwaltung lokaler Server sowie cloudbasierter IT-Infrastrukturen - Erfahrung mit kleinen und mittelständischen Unternehmen - Sensibilität für Datenschutz und anwaltliche Verschwiegenheit - Möglichkeit der persönlichen Betreuung vor Ort in Berlin Erwartetes Ergebnis: Zunächst ist eine umfassende Bestandsaufnahme gewünscht, gefolgt von der Entwicklung und Umsetzung eines konkreten Maßnahmenplans. Darüber hinaus besteht Interesse an einer langfristigen Zusammenarbeit auf Stundenbasis zur laufenden Betreuung der Kanzlei-IT. Arbeitsmodell: Vor Ort in 10787 Berlin",
+      "first_seen": "2026-12-27T19:25:21.637738+00:00",
+      "id": "c3f93648dfdf0c99",
+      "matched_keywords": [
+        "netz"
+      ],
+      "published": "2026-12-27T20:14:14+01:00",
+      "source": "freelancermap.de",
+      "title": "IT-Freelancer für Neustrukturierung der Kanzlei-IT in Berlin gesucht",
+      "url": "https://www.freelancermap.de/projekt/it-freelancer-fuer-neustrukturierung-der-kanzlei-it-in-berlin-gesucht"
+    },
+    {
       "description": "Hallo zusammen, ich bin Moez, Diplom-Wirtschaftsinformatiker mit über 17 Jahren Berufserfahrung und seit 2024 erfolgreich als Solo-Selbstständiger unter der Marke SayDone Consulting tätig. Ich möchte mein Geschäft weiterentwickeln und suche einen zuverlässigen Sales-Partner, der Lust hat, gemeinsam etwas aufzubauen und langfristig erfolgreich zu sein. So stelle ich mir deine Aufgaben vor: B2B-Vertrieb und Neukundenakquise Leadgenerierung und Identifikation neuer Geschäftsmöglichkeiten Direktansprache potenzieller Kunden (Cold Outreach) Aufbau und Pflege von Kundenbeziehungen und Netzwerken CRM-Management und Pflege der Sales Pipeline Weiterentwicklung der Vertriebsstrategie Angebots- und Vertragsverhandlungen Unser Leistungsportfolio umfasst unter anderem Business Intelligence, Datenmanagement, Data & AI Governance, Business Analysis & Product Ownership, Finanzcontrolling sowie Digitalisierung für KMU. Mit dir möchte ich das Leistungsportfolio entsprechend den Markt- und Kundenbedürfnissen weiterentwickeln, um gemeinsam unsere Kunden bestmöglich zu unterstützen. Was mir wichtig ist: Ich suche keinen Angestellten, sondern einen selbstständigen Partner auf Augenhöhe, der unternehmerisch denkt und Freude am Vertrieb hat. Vom gemeinsamen Erfolg sollen wir beide profitieren. Wie wir die Zusammenarbeit und das Vergütungsmodell gestalten, können wir gemeinsam besprechen. Wenn du Lust darauf hast, lass uns unverbindlich kennenlernen und schauen, ob die Chemie stimmt. Viele Grüße Moez Seyedan SayDone Consulting https://www.saydone-consulting.de Tel.: *****",
       "first_seen": "2026-12-26T16:00:17.436838+00:00",
       "id": "c762a21d524d6bd9",
@@ -2675,5 +2687,5 @@
       "url": "https://www.freelancermap.de/projekt/100-prozent-hannover-projektmanager-m-w-d-mit-starkem-bankenhintergrund"
     }
   ],
-  "updated_at": "2026-12-27T14:12:51.760363+00:00"
+  "updated_at": "2026-12-27T19:25:21.672144+00:00"
 }
